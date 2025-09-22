@@ -1,0 +1,18 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31912.275
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{F509F2BF-307A-49D2-80A2-3EBADD748A08}") = "ProductInventory.Api", "ProductInventory.Api.csproj", "{BB51B26E-1AAF-40DC-A88A-8EE86EC9609B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB51B26E-1AAF-40DC-A88A-8EE86EC9609B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB51B26E-1AAF-40DC-A88A-8EE86EC9609B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB51B26E-1AAF-40DC-A88A-8EE86EC9609B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB51B26E-1AAF-40DC-A88A-8EE86EC9609B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
